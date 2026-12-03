@@ -1,0 +1,19 @@
+{
+  "name": "Kalori — Pencatat Kalori Harian",
+  "short_name": "Kalori",
+  "description": "Catat makanan harian dan pantau target kalori dengan cepat.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F2F6F1",
+  "theme_color": "#0A2416",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
